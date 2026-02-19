@@ -89,6 +89,32 @@
       background: #22c55e;
       color: #fff;
     }
+
+    .clear-btn {
+      margin-top: 14px;
+      margin-left: 8px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 22px;
+      background: transparent;
+      color: #888;
+      border: 1px solid #333;
+      border-radius: 10px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .clear-btn:hover {
+      color: #fff;
+      border-color: #555;
+    }
+
+    .clear-btn:active {
+      transform: scale(0.96);
+    }
   </style>
 </head>
 <body>
@@ -102,6 +128,7 @@
       </svg>
       <span id="btn-label">Copy</span>
     </button>
+    <button class="clear-btn" id="clear-btn">Clear</button>
   </div>
 
   <script>
@@ -127,6 +154,11 @@
           label.textContent = "Copy";
         }, 2000);
       }
+    });
+
+    document.getElementById("clear-btn").addEventListener("click", () => {
+      input.value = "";
+      input.focus();
     });
   </script>
 </body>
