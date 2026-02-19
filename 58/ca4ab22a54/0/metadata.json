@@ -1,0 +1,32 @@
+{
+  "cli_version": "0.4.5",
+  "checkpoint_id": "58ca4ab22a54",
+  "session_id": "183b17d4-b5a4-444f-a9d1-e27b62ee963c",
+  "strategy": "manual-commit",
+  "created_at": "2026-02-19T21:27:40.2599Z",
+  "branch": "main",
+  "checkpoints_count": 1,
+  "files_touched": [
+    "index.html"
+  ],
+  "agent": "Claude Code",
+  "turn_id": "c33067a0dc0f",
+  "transcript_identifier_at_start": "36ed9185-fd7d-4d0b-9e34-9dd07bf46f96",
+  "token_usage": {
+    "input_tokens": 8,
+    "cache_creation_tokens": 12668,
+    "cache_read_tokens": 119206,
+    "output_tokens": 573,
+    "api_call_count": 6
+  },
+  "initial_attribution": {
+    "calculated_at": "2026-02-19T21:27:40.241517Z",
+    "agent_lines": 32,
+    "human_added": 4,
+    "human_modified": 0,
+    "human_removed": 0,
+    "total_committed": 36,
+    "agent_percentage": 88.88888888888889
+  },
+  "transcript_path": ".claude/projects/-Users-gold-testing-entire/183b17d4-b5a4-444f-a9d1-e27b62ee963c.jsonl"
+}
